@@ -1,8 +1,10 @@
 name = "xxw-1212"
 main = "_worker.js"
 compatibility_date = "2025-11-04"
-keep_vars = true
-
+keep_vars =
+ADMIN = "542201498"
+UUID = "035e26ec-f096-4a92-9336-a80aeeae9448"
+# ...
 #[[kv_namespaces]]
 #binding = "KV"			#KV绑定名默认不可修改
 #id = "1516af9c1abc4003aa843a94785bee38"				#KV数据库id
